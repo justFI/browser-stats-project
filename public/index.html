@@ -128,44 +128,6 @@
                 <div id="comparison-result" aria-live="polite" class="p-6 bg-white rounded-lg border border-indigo-100 text-gray-700 hidden shadow-inner leading-relaxed"></div>
             </div>
 
-            <!-- AI 分析模块 -->
-            <div id="ai-analysis-section" class="bg-gradient-to-br from-blue-50 to-indigo-100 p-6 md:p-8 rounded-xl shadow-lg border border-blue-200">
-                <div class="flex items-center justify-between mb-4">
-                    <h2 class="text-2xl font-bold flex items-center text-gray-900">
-                        <span class="text-yellow-500 mr-2" data-lucide="sparkles"></span> AI 智能分析
-                    </h2>
-                </div>
-                <div id="analysis-content" class="text-gray-700 space-y-4">
-                    <p class="text-lg">点击下方按钮，让 Gemini AI 为您分析当前浏览器市场的趋势和关键点。</p>
-                    <div id="analysis-result" aria-live="polite" class="p-5 bg-blue-50 rounded-lg border border-blue-200 text-blue-800 hidden"></div>
-                </div>
-                <div class="mt-8 text-center">
-                    <button id="analyzeBtn" class="bg-blue-600 text-white font-bold py-3 px-8 rounded-full hover:bg-blue-700 transition-all duration-300 ease-in-out transform hover:scale-105 flex items-center justify-center mx-auto shadow-lg disabled:bg-gray-400 disabled:transform-none disabled:shadow-none">
-                        <span id="btn-text" class="mr-2">生成分析报告</span>
-                        <div id="loader" class="loader w-5 h-5 border-2 border-white border-t-transparent rounded-full hidden"></div>
-                    </button>
-                </div>
-            </div>
-
-            <!-- 未来趋势预测模块 -->
-            <div id="ai-trend-prediction-section" class="bg-gradient-to-br from-green-50 to-teal-100 p-6 md:p-8 rounded-xl shadow-lg border border-green-200">
-                <div class="flex items-center justify-between mb-4">
-                    <h2 class="text-2xl font-bold flex items-center text-gray-900">
-                        <span class="text-green-600 mr-2" data-lucide="trending-up"></span> 未来趋势预测
-                    </h2>
-                </div>
-                <div id="prediction-content" class="text-gray-700 space-y-4">
-                    <p class="text-lg">让 Gemini AI 根据当前数据，预测未来浏览器市场的发展趋势。</p>
-                    <div id="prediction-result" aria-live="polite" class="p-5 bg-green-50 rounded-lg border border-green-200 text-green-800 hidden"></div>
-                </div>
-                <div class="mt-8 text-center">
-                    <button id="predictBtn" class="bg-green-600 text-white font-bold py-3 px-8 rounded-full hover:bg-green-700 transition-all duration-300 ease-in-out transform hover:scale-105 flex items-center justify-center mx-auto shadow-lg disabled:bg-gray-400 disabled:transform-none disabled:shadow-none">
-                        <span id="predict-btn-text" class="mr-2">预测未来趋势</span>
-                        <div id="predict-loader" class="loader w-5 h-5 border-2 border-white border-t-transparent rounded-full hidden"></div>
-                    </button>
-                </div>
-            </div>
-
             <!-- 数据表格 -->
             <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg border border-gray-100">
                 <h2 class="text-2xl font-bold mb-6 text-gray-900 flex items-center">

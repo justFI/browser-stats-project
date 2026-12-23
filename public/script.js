@@ -106,54 +106,6 @@ document.addEventListener('DOMContentLoaded', () => {
         lucide.createIcons();
     }
 
-    // 市场分析
-    const analyzeBtn = document.getElementById('analyzeBtn');
-    const analysisResult = document.getElementById('analysis-result');
-    const loader = document.getElementById('loader');
-    const btnText = document.getElementById('btn-text');
-    const initialPromptText = document.querySelector('#analysis-content p');
-
-    analyzeBtn.addEventListener('click', async () => {
-        setBusy({ button: analyzeBtn, loader, label: btnText, loadingText: '分析中...', idleText: '生成分析报告', busy: true });
-        analysisResult.classList.add('hidden');
-        if (initialPromptText) initialPromptText.classList.add('hidden');
-
-        try {
-            const prompt = `请根据以下全球浏览器市场份额数据，为普通用户生成一段大约100-150字的简短市场分析。请用友好、易于理解的语言，指出1-2个最主要的市场趋势或现象。数据如下：${dataSummary()}。`;
-            const text = await askGemini(prompt);
-            analysisResult.innerHTML = renderText(text);
-        } catch (error) {
-            analysisResult.innerHTML = `<p class="text-red-600">分析暂时不可用，请稍后重试。</p><small class="text-red-500">${escapeHtml(error.message)}</small>`;
-        } finally {
-            analysisResult.classList.remove('hidden');
-            setBusy({ button: analyzeBtn, loader, label: btnText, loadingText: '分析中...', idleText: '生成分析报告', busy: false });
-        }
-    });
-
-    // 未来趋势预测
-    const predictBtn = document.getElementById('predictBtn');
-    const predictionResult = document.getElementById('prediction-result');
-    const predictLoader = document.getElementById('predict-loader');
-    const predictBtnText = document.getElementById('predict-btn-text');
-    const initialPredictionText = document.querySelector('#prediction-content p');
-
-    predictBtn.addEventListener('click', async () => {
-        setBusy({ button: predictBtn, loader: predictLoader, label: predictBtnText, loadingText: '预测中...', idleText: '重新预测趋势', busy: true });
-        predictionResult.classList.add('hidden');
-        if (initialPredictionText) initialPredictionText.classList.add('hidden');
-
-        try {
-            const prompt = `根据以下全球浏览器市场份额数据：${dataSummary()}，请预测未来1-3年内浏览器市场可能出现的趋势、潜在的挑战或机遇，并简要说明原因。请用友好、易于理解的语言，字数在150-200字之间。`;
-            const text = await askGemini(prompt);
-            predictionResult.innerHTML = renderText(text);
-        } catch (error) {
-            predictionResult.innerHTML = `<p class="text-red-600">预测暂时不可用，请稍后重试。</p><small class="text-red-500">${escapeHtml(error.message)}</small>`;
-        } finally {
-            predictionResult.classList.remove('hidden');
-            setBusy({ button: predictBtn, loader: predictLoader, label: predictBtnText, loadingText: '预测中...', idleText: '重新预测趋势', busy: false });
-        }
-    });
-
     // AI 浏览器对比
     const compareBtn = document.getElementById('compareBtn');
     const comparisonResult = document.getElementById('comparison-result');

@@ -1,6 +1,6 @@
 # Browser Stats Project
 
-展示全球浏览器市场份额，并通过 Gemini AI 提供市场分析、浏览器对比和趋势预测。前端为静态页面，后端为 Vercel Serverless Function（`api/gemini.js`），安全代理 Gemini API。
+展示全球浏览器市场份额，并通过 Gemini AI 提供浏览器对比分析。前端为静态页面，后端为 Vercel Serverless Function（`api/gemini.js`），安全代理 Gemini API。
 
 ## 本地开发
 
