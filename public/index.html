@@ -7,13 +7,13 @@
     <!-- 引入 Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- 引入 Chart.js -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
     <!-- 引入 Google Fonts 的 Inter 字体 -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <!-- 引入 Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script> 
+    <script src="https://unpkg.com/lucide@0.544.0/dist/umd/lucide.min.js"></script> 
     <style>
         /* 自定义样式 */
         body {
@@ -78,7 +78,7 @@
                 <!-- 折线图：近期趋势 -->
                 <div class="bg-white p-6 rounded-xl shadow-lg border border-gray-100">
                     <h2 class="text-xl font-bold mb-4 text-gray-900 flex items-center">
-                        <span class="mr-2 text-blue-600" data-lucide="activity"></span> 近期趋势 (模拟数据)
+                        <span class="mr-2 text-blue-600" data-lucide="activity"></span> 近期趋势 (示例数据)
                     </h2>
                     <div class="relative h-64">
                         <canvas id="trendLineChart"></canvas>
@@ -125,7 +125,7 @@
                     </button>
                 </div>
 
-                <div id="comparison-result" class="p-6 bg-white rounded-lg border border-indigo-100 text-gray-700 hidden shadow-inner leading-relaxed"></div>
+                <div id="comparison-result" aria-live="polite" class="p-6 bg-white rounded-lg border border-indigo-100 text-gray-700 hidden shadow-inner leading-relaxed"></div>
             </div>
 
             <!-- AI 分析模块 -->
@@ -137,7 +137,7 @@
                 </div>
                 <div id="analysis-content" class="text-gray-700 space-y-4">
                     <p class="text-lg">点击下方按钮，让 Gemini AI 为您分析当前浏览器市场的趋势和关键点。</p>
-                    <div id="analysis-result" class="p-5 bg-blue-50 rounded-lg border border-blue-200 text-blue-800 hidden"></div>
+                    <div id="analysis-result" aria-live="polite" class="p-5 bg-blue-50 rounded-lg border border-blue-200 text-blue-800 hidden"></div>
                 </div>
                 <div class="mt-8 text-center">
                     <button id="analyzeBtn" class="bg-blue-600 text-white font-bold py-3 px-8 rounded-full hover:bg-blue-700 transition-all duration-300 ease-in-out transform hover:scale-105 flex items-center justify-center mx-auto shadow-lg disabled:bg-gray-400 disabled:transform-none disabled:shadow-none">
@@ -156,7 +156,7 @@
                 </div>
                 <div id="prediction-content" class="text-gray-700 space-y-4">
                     <p class="text-lg">让 Gemini AI 根据当前数据，预测未来浏览器市场的发展趋势。</p>
-                    <div id="prediction-result" class="p-5 bg-green-50 rounded-lg border border-green-200 text-green-800 hidden"></div>
+                    <div id="prediction-result" aria-live="polite" class="p-5 bg-green-50 rounded-lg border border-green-200 text-green-800 hidden"></div>
                 </div>
                 <div class="mt-8 text-center">
                     <button id="predictBtn" class="bg-green-600 text-white font-bold py-3 px-8 rounded-full hover:bg-green-700 transition-all duration-300 ease-in-out transform hover:scale-105 flex items-center justify-center mx-auto shadow-lg disabled:bg-gray-400 disabled:transform-none disabled:shadow-none">

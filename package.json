@@ -1,7 +1,14 @@
 {
   "name": "browser-stats-project",
   "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
   "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
     "node-fetch": "^2.6.7"
   }
 }
